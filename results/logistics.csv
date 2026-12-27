@@ -1,0 +1,11 @@
+domain,problem,sat_runtime,hsp_runtime,sat_makespan,hsp_makespan,sat_status,hsp_status
+logistics,p03,0.91,0.39,15,15,ok,ok
+logistics,p08,0.83,0.61,16,14,ok,ok
+logistics,p02,1.61,0.62,32,19,ok,ok
+logistics,p01,1.08,0.64,32,20,ok,ok
+logistics,p05,2.32,0.67,30,17,ok,ok
+logistics,p06,0.73,0.67,8,8,ok,ok
+logistics,p09,1.4,0.67,32,25,ok,ok
+logistics,p04,2.12,0.74,31,27,ok,ok
+logistics,p07,1.29,0.82,30,26,ok,ok
+logistics,p10,1.13,0.84,32,24,ok,ok

@@ -1,0 +1,11 @@
+domain,problem,sat_runtime,hsp_runtime,sat_makespan,hsp_makespan,sat_status,hsp_status
+depots,p01,0.59,0.24,13,10,ok,ok
+depots,p02,1.61,0.37,16,15,ok,ok
+depots,p07,53.89,0.85,31,21,ok,ok
+depots,p03,300,1.22,,29,timeout,ok
+depots,p10,300,1.32,,25,timeout,ok
+depots,p04,300,3.86,,30,timeout,ok
+depots,p08,300,59.7,,34,timeout,ok
+depots,p05,300,77.19,,44,timeout,ok
+depots,p06,11.096441973999845,300,,,no_plan,timeout
+depots,p09,13.039023170999826,300,,,no_plan,timeout

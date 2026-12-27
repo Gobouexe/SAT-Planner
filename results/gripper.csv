@@ -1,0 +1,11 @@
+domain,problem,sat_runtime,hsp_runtime,sat_makespan,hsp_makespan,sat_status,hsp_status
+gripper,p02,10.34,0.23,29,17,ok,ok
+gripper,p03,10.46,0.36,29,23,ok,ok
+gripper,p01,0.8,0.46,13,11,ok,ok
+gripper,p04,300,1.65,,29,timeout,ok
+gripper,p05,300,5.55,,35,timeout,ok
+gripper,p06,300,43.48,,41,timeout,ok
+gripper,p07,300,300,,,timeout,timeout
+gripper,p08,300,300,,,timeout,timeout
+gripper,p09,300,300,,,timeout,timeout
+gripper,p10,300,300,,,timeout,timeout

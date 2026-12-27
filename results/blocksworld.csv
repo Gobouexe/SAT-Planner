@@ -1,0 +1,11 @@
+domain,problem,sat_runtime,hsp_runtime,sat_makespan,hsp_makespan,sat_status,hsp_status
+blocksworld,p02,0.72,0.2,12,10,ok,ok
+blocksworld,p08,0.64,0.29,16,10,ok,ok
+blocksworld,p01,0.41,0.31,6,6,ok,ok
+blocksworld,p07,0.6,0.32,14,12,ok,ok
+blocksworld,p10,1.7,0.33,24,20,ok,ok
+blocksworld,p03,0.4,0.42,6,6,ok,ok
+blocksworld,p06,0.74,0.45,16,16,ok,ok
+blocksworld,p09,0.54,0.47,30,20,ok,ok
+blocksworld,p04,0.62,0.48,16,12,ok,ok
+blocksworld,p05,0.58,0.61,16,10,ok,ok
